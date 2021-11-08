@@ -1,4 +1,4 @@
-Notetaker: Amanda, Scrum master: Sophie
+8 November 2021 (Notetaker: Amanda Vuong)
 
 From the weekend Amanda fixed the 2nd API so that it shows the recipe details on a webpage and started implementing the code on where a user can create a recipe and it is stored in the Firestore database. 
 
